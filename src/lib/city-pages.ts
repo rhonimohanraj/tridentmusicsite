@@ -267,6 +267,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Most likely. Recent Brandon bookings include weddings at The Firehall Event Venue and the Dome Building, socials at the Riverview Curling Club and Royal Canadian Legion Branch 3, and Wheat Kings game nights at the Keystone Centre. If your room is new to us, we call the venue before the day to check power, load-in and where the dance floor sits, so setup goes quickly.",
       },
+      {
+        question: "Can we book a DJ for a Christmas party or New Year's Eve in Brandon?",
+        answer:
+          "Yes. Company Christmas parties, holiday markets and New Year's Eve socials are a big part of our winter in Brandon. In November 2026 we ran the music for both days of the Apple & Pine Christmas Market in the Keystone Centre's Manitoba Room, and our holiday bookings include a New Year's Eve social at Royal Canadian Legion Branch 3. Send your date, venue and guest count, and you'll have a written quote within 24 hours.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
@@ -444,6 +449,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         question: "Will our Winnipeg DJ play clean versions of songs?",
         answer:
           "Yes, if you want them. Our library carries clean radio edits of the songs most requested at weddings, which helps when grandparents, kids or coworkers are on the dance floor. At your music consultation you decide whether the night stays clean, switches to original versions later in the evening, or plays everything as released. Your do-not-play list still applies to every request.",
+      },
+      {
+        question: "What does our Winnipeg DJ need from the venue?",
+        answer:
+          "Mostly space and power. We bring the sound system, wireless microphones and dance-floor lighting, so the venue only needs to give us a spot beside the dance floor near standard outlets, a load-in time before guests arrive, and the room's music end time or any sound limit. If your Winnipeg venue has a coordinator, we confirm those details with them directly before the day.",
       },
     ],
     otherCity: {

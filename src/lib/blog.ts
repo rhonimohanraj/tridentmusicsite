@@ -7,6 +7,8 @@ export interface BlogPost {
   image: string;
   slug: string;
   content: string[];
+  /** Optional closing link to the matching city landing page. */
+  cityLink?: { before: string; anchor: string; href: string; after: string };
 }
 
 export const blogPosts: BlogPost[] = [
@@ -85,6 +87,12 @@ export const blogPosts: BlogPost[] = [
       "10. Delta Hotels Winnipeg \u2014 A reliable, well-run venue that\u2019s easy to work with. Great for couples who want a stress-free setup and a room that\u2019s purpose-built for events.",
       "No matter which venue you choose, we\u2019ll visit it beforehand, plan the setup, and make sure the sound and energy are perfect for your space. Let\u2019s talk about your Winnipeg wedding.",
     ],
+    cityLink: {
+      before: "Planning a Winnipeg wedding? Our page for a ",
+      anchor: "wedding DJ in Winnipeg",
+      href: "/dj-service/winnipeg",
+      after: " covers packages, Winnipeg venues, neighbourhoods and drive times.",
+    },
   },
   {
     title: "Best DJ Service In Brandon? Trident Music",
@@ -102,6 +110,12 @@ export const blogPosts: BlogPost[] = [
       "We\u2019ve been trusted with hundreds of Brandon weddings, corporate events, grad parties, and socials. The reason people keep coming back? Because their guests don\u2019t stop talking about the music.",
       "Ready to book the best DJ service in Brandon? Fill out our inquiry form and we\u2019ll have a custom quote in your inbox within 24 hours.",
     ],
+    cityLink: {
+      before: "Planning in Westman? Our page for a ",
+      anchor: "wedding DJ in Brandon",
+      href: "/dj-service/brandon",
+      after: " covers packages, Brandon venues and drive times.",
+    },
   },
   {
     title: "Top 10 Reasons to Choose Trident Music for Your Manitoba Event",
