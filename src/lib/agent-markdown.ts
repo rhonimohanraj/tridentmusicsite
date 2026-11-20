@@ -6,6 +6,7 @@ import { homeShowcase, services, teamMembers, testimonials, navigation } from ".
 import { LOCATIONS, CITY_SLUGS, type LocationConfig, type LocationSlug } from "./locations";
 import { business, SITE_URL } from "./site";
 import { trustPages, type TrustPage } from "./trust-pages";
+import givesBack from "./gives-back.json";
 
 const plain = (s: string) => s.replace(/\n/g, " ");
 
@@ -28,6 +29,7 @@ function pagesBlock(): string {
     ...navigation.map((n) => ({ label: n.label, path: n.href })),
     ...CITY_SLUGS.map((s) => ({ label: `DJ service in ${LOCATIONS[s].city}`, path: `/dj-service/${s}` })),
     { label: "About", path: "/about" },
+    { label: "Gives Back", path: "/giving-back" },
     { label: "Contact", path: "/contact" },
     { label: "Privacy policy", path: "/privacy" },
   ];
@@ -264,6 +266,8 @@ export function markdownForPath(path: string): string | null {
         return blogIndexMarkdown();
       case "podcast":
         return podcastMarkdown();
+      case "giving-back":
+        return givesBack.markdown;
       case "about":
       case "contact":
       case "privacy":

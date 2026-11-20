@@ -1,0 +1,160 @@
+{
+  "_generated": "by 01_TEG/00_Trident Event Group/01 Marketing/Website/gives-back/build.py — edit data.json there",
+  "division": {
+    "name": "Trident Music",
+    "short": "Music",
+    "lede": "The DJ sets, MC hours and sound systems Trident Music has given to fundraisers and community nights, free of charge.",
+    "meta_description": "The DJ sets, MC hours and sound Trident Music has donated to fundraisers and community events in Brandon and Westman.",
+    "hero_html": "Some dance floors <em>raise money.</em>",
+    "give_heading_html": "What a DJ brings <em>to a fundraiser.</em>",
+    "stories_heading_html": "Nights we <em>played for free.</em>",
+    "give": [
+      {
+        "title": "A DJ and MC",
+        "body": "A host who keeps the program on time, introduces the speakers and keeps the room listening when it matters."
+      },
+      {
+        "title": "Sound sized for the room",
+        "body": "Speakers, microphones and backups, set up and torn down by our crew."
+      },
+      {
+        "title": "A room that stays",
+        "body": "Guests who are having a good time stay longer, and the longer they stay, the more the cause raises."
+      }
+    ]
+  },
+  "why": {
+    "heading_html": "The people you want to see <em>win.</em>",
+    "paragraphs": [
+      "Brandon gave us our first dance floors. Basement parties, high school dances, a first wedding with one speaker and a laptop. Every booking since then started with someone in this community taking a chance on us.",
+      "So when Holden's family raises money for A-T research, or United Way fills a room to fund Helping Hands and Samaritan House, we bring what we are good at. Our sound, our booths, our cameras and our crew, at no cost to them.",
+      "We believe a community that gives back grows together. The boy at the fundraiser dinner, the volunteer ladling soup at Helping Hands, the shop owner at a Chamber event: these are the people we want to see win. Every year since 2022 we have shown up for them, and when they win, all of us do."
+    ],
+    "signature": "Rhoni Mohanraj",
+    "signature_role": "Founder, Trident Event Group"
+  },
+  "scopeNote": "Everything on this page was given for free: our services, our gear and our crew's time. Cash sponsorships are a separate thing. This page is a record of the work we donated.",
+  "ask": {
+    "eyebrow": "Nominate a cause",
+    "heading_html": "Know someone who deserves <em>a win?</em>",
+    "body": "Tell us about the person, the cause or the community event. Each year we choose a handful of causes to support with our services and our time.",
+    "rules": [
+      "Based in Westman, or in a community we serve across Manitoba and Saskatchewan.",
+      "A registered charity, a non-profit, a school, or a family raising money for someone in need.",
+      "At least six weeks before the event, so we can plan the crew and gear.",
+      "We read every nomination, even in the years we can only say yes to a few."
+    ],
+    "button": "Nominate a cause",
+    "email": "hello@tridenteventgroup.ca",
+    "subject": "Trident Gives Back nomination"
+  },
+  "thanks": "To every organizer, volunteer and guest who filled these rooms: thank you for letting us be part of it.",
+  "stats": [
+    {
+      "num": "4",
+      "label": "Causes supported"
+    },
+    {
+      "num": "4",
+      "label": "Organizations"
+    },
+    {
+      "num": "2",
+      "label": "Years of giving"
+    }
+  ],
+  "orgs": [
+    {
+      "id": "hope4holden",
+      "name": "Hope 4 Holden",
+      "url": "https://hope4holden.com",
+      "logo": "/images/gives-back/hope4holden.webp"
+    },
+    {
+      "id": "habitat-brandon",
+      "name": "Habitat for Humanity Brandon",
+      "url": "",
+      "logo": null
+    },
+    {
+      "id": "evo-golf",
+      "name": "EVO Golf",
+      "url": "https://www.evogolf.ca",
+      "logo": "/images/gives-back/evo-golf.webp"
+    },
+    {
+      "id": "cancercare",
+      "name": "CancerCare Manitoba Foundation",
+      "url": "https://www.cancercarefdn.mb.ca",
+      "logo": "/images/gives-back/cancercare-mb-foundation.webp"
+    }
+  ],
+  "stories": [
+    {
+      "id": "hope4holden-2026",
+      "date": "2026-06-18",
+      "dateLabel": "June 2026",
+      "title": "Hope 4 Holden, year two",
+      "story": "Holden is a local boy living with ataxia-telangiectasia (A-T), a rare condition that affects movement and the immune system. His family turned their fight into a fundraiser dinner and golf tournament for A-T research and the families living with it. When they asked us back for a second year, the answer was easy.",
+      "orgs": [
+        "Hope 4 Holden"
+      ],
+      "gave": "The DJ for the fundraiser dinner at the Victoria Inn.",
+      "alongside": [
+        "Photobooths"
+      ],
+      "quote": null
+    },
+    {
+      "id": "habitat-bingo-2026",
+      "date": "2026-02-10",
+      "dateLabel": "February 2026",
+      "title": "Designer Bag Bingo for Habitat for Humanity",
+      "story": "Habitat for Humanity Brandon builds affordable homes alongside lower-income working families. Its Designer Bag Bingo at the Legion is one of the liveliest fundraisers in town, and we signed on as the entertainment.",
+      "orgs": [
+        "Habitat for Humanity Brandon"
+      ],
+      "gave": "Joey Simms as emcee, with sound and music for the night.",
+      "alongside": [
+        "Photobooths"
+      ],
+      "quote": null
+    },
+    {
+      "id": "evo-holiday-classic-2025",
+      "date": "2025-12-27",
+      "dateLabel": "December 2025",
+      "title": "EVO Golf Holiday Classic",
+      "story": "EVO Golf's Holiday Classic raises money for CancerCare Manitoba Foundation, and every dollar raised stays in Manitoba. EVO asked local businesses to donate their time, and four Trident teams said yes.",
+      "orgs": [
+        "EVO Golf",
+        "CancerCare Manitoba Foundation"
+      ],
+      "gave": "A DJ for the evening program.",
+      "alongside": [
+        "Photobooths",
+        "Films",
+        "Studios"
+      ],
+      "quote": null
+    },
+    {
+      "id": "hope4holden-2025",
+      "date": "2025-06-12",
+      "dateLabel": "June 2025",
+      "title": "The first Hope 4 Holden",
+      "story": "The first Hope 4 Holden filled the Grand Salon at the Victoria Inn for a dinner, followed the next day by a golf tournament at Glen Lea. Every dollar went toward A-T research and support for families. We wanted the night to feel as big as the cause.",
+      "orgs": [
+        "Hope 4 Holden"
+      ],
+      "gave": "The DJ for the fundraiser dinner.",
+      "alongside": [
+        "Photobooths",
+        "Studios",
+        "AV"
+      ],
+      "quote": null
+    }
+  ],
+  "markdown": "# Trident Music Gives Back\n\n> The DJ sets, MC hours and sound systems Trident Music has given to fundraisers and community nights, free of charge.\n\n## Why we do this: The people you want to see win.\n\nBrandon gave us our first dance floors. Basement parties, high school dances, a first wedding with one speaker and a laptop. Every booking since then started with someone in this community taking a chance on us.\n\nSo when Holden's family raises money for A-T research, or United Way fills a room to fund Helping Hands and Samaritan House, we bring what we are good at. Our sound, our booths, our cameras and our crew, at no cost to them.\n\nWe believe a community that gives back grows together. The boy at the fundraiser dinner, the volunteer ladling soup at Helping Hands, the shop owner at a Chamber event: these are the people we want to see win. Every year since 2022 we have shown up for them, and when they win, all of us do.\n\n— Rhoni Mohanraj, Founder, Trident Event Group\n\n## What we give: What a DJ brings to a fundraiser.\n\nEverything on this page was given for free: our services, our gear and our crew's time. Cash sponsorships are a separate thing. This page is a record of the work we donated.\n\n- **A DJ and MC**: A host who keeps the program on time, introduces the speakers and keeps the room listening when it matters.\n- **Sound sized for the room**: Speakers, microphones and backups, set up and torn down by our crew.\n- **A room that stays**: Guests who are having a good time stay longer, and the longer they stay, the more the cause raises.\n\n## By the numbers\n\n- 4 causes supported\n- 4 organizations\n- 2 years of giving\n\n## The stories: Nights we played for free.\n\n### Hope 4 Holden, year two (June 2026)\n\nWith [Hope 4 Holden](https://hope4holden.com).\n\nHolden is a local boy living with ataxia-telangiectasia (A-T), a rare condition that affects movement and the immune system. His family turned their fight into a fundraiser dinner and golf tournament for A-T research and the families living with it. When they asked us back for a second year, the answer was easy.\n\n- Trident Music: The DJ for the fundraiser dinner at the Victoria Inn.\n\n### Designer Bag Bingo for Habitat for Humanity (February 2026)\n\nWith Habitat for Humanity Brandon.\n\nHabitat for Humanity Brandon builds affordable homes alongside lower-income working families. Its Designer Bag Bingo at the Legion is one of the liveliest fundraisers in town, and we signed on as the entertainment.\n\n- Trident Music: Joey Simms as emcee, with sound and music for the night.\n\n### EVO Golf Holiday Classic (December 2025)\n\nWith [EVO Golf](https://www.evogolf.ca), [CancerCare Manitoba Foundation](https://www.cancercarefdn.mb.ca).\n\nEVO Golf's Holiday Classic raises money for CancerCare Manitoba Foundation, and every dollar raised stays in Manitoba. EVO asked local businesses to donate their time, and four Trident teams said yes.\n\n- Trident Music: A DJ for the evening program.\n\n### The first Hope 4 Holden (June 2025)\n\nWith [Hope 4 Holden](https://hope4holden.com).\n\nThe first Hope 4 Holden filled the Grand Salon at the Victoria Inn for a dinner, followed the next day by a golf tournament at Glen Lea. Every dollar went toward A-T research and support for families. We wanted the night to feel as big as the cause.\n\n- Trident Music: The DJ for the fundraiser dinner.\n\n## Nominate a cause: Know someone who deserves a win?\n\nTell us about the person, the cause or the community event. Each year we choose a handful of causes to support with our services and our time.\n\n- Based in Westman, or in a community we serve across Manitoba and Saskatchewan.\n- A registered charity, a non-profit, a school, or a family raising money for someone in need.\n- At least six weeks before the event, so we can plan the crew and gear.\n- We read every nomination, even in the years we can only say yes to a few.\n\nEmail hello@tridenteventgroup.ca with the subject \"Trident Gives Back nomination\".\n\nTo every organizer, volunteer and guest who filled these rooms: thank you for letting us be part of it.\n\n---\n\nTrident Event Group Inc. · 19 Premier Avenue, Brandon, MB R7B 3N9, Canada · hello@tridenteventgroup.ca · +1 431-441-2676\n"
+}

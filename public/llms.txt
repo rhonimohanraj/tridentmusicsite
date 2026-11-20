@@ -43,6 +43,7 @@ Every page is also available as Markdown: request it with `Accept: text/markdown
 - [Inquire](https://www.tridentmusic.ca/inquire.md): how to request a quote ([HTML](https://www.tridentmusic.ca/inquire))
 - [Contact](https://www.tridentmusic.ca/contact.md): email, phone, addresses, hours, service area ([HTML](https://www.tridentmusic.ca/contact))
 - [About](https://www.tridentmusic.ca/about.md): who Trident Music is and what is included ([HTML](https://www.tridentmusic.ca/about))
+- [Gives Back](https://www.tridentmusic.ca/giving-back.md): DJ sets, MC hours and sound we have donated to fundraisers and community causes ([HTML](https://www.tridentmusic.ca/giving-back))
 - [The Team](https://www.tridentmusic.ca/the-team.md): DJs, hosts, MCs, and staff ([HTML](https://www.tridentmusic.ca/the-team))
 - [Brandon DJ service](https://www.tridentmusic.ca/dj-service/brandon.md) ([HTML](https://www.tridentmusic.ca/dj-service/brandon))
 - [Winnipeg DJ service](https://www.tridentmusic.ca/dj-service/winnipeg.md) ([HTML](https://www.tridentmusic.ca/dj-service/winnipeg))

@@ -8,6 +8,7 @@ const links = [
   { label: "Event Group", href: "https://www.tridenteventgroup.ca", external: true },
   { label: "Instagram", href: socialLinks.instagram, external: true },
   { label: "About", href: "/about", external: false },
+  { label: "Gives Back", href: "/giving-back", external: false },
   { label: "Contact", href: "/contact", external: false },
   { label: "Privacy", href: "/privacy", external: false },
 ];
