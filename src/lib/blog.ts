@@ -65,10 +65,10 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    title: "Top 10 Wedding Venues in Winnipeg We Love Working With",
+    title: "Top 10 Wedding Venues in Winnipeg, Manitoba",
     excerpt: "Our top 10 favorite Winnipeg wedding venues",
     metaDescription:
-      "Our top 10 favourite Winnipeg wedding venues, from The Metropolitan to The Fort Garry Hotel, picked by DJs who have played weddings across the city for years.",
+      "Our top 10 wedding venues in Winnipeg, Manitoba, from The Metropolitan to The Fort Garry Hotel, picked by DJs who play weddings across the city.",
     category: "Venues",
     image:
       "https://framerusercontent.com/images/8FxAMW3iIeXfGczdzs3wAtW5g38.jpg?width=1400&height=851",
