@@ -463,7 +463,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       {
         question: "Do you DJ company Christmas parties in Winnipeg?",
         answer:
-          "Yes. At a Winnipeg holiday party the same DJ can MC your program, run wireless microphones for speeches and awards, and switch to a dance set once dinner is done. We bring the sound system plus stage and room lighting. December Saturdays go first, so send your date, venue and guest count early, and you'll have a written quote within 24 hours.",
+          "Yes. At a Winnipeg holiday party the same DJ can MC your program, run wireless microphones for speeches and awards, and switch to a dance set once dinner is done. We bring the sound system plus stage and room lighting. December party dates go first, so send your date, venue and guest count early, and you'll have a written quote within 24 hours.",
       },
     ],
     otherCity: {
@@ -473,7 +473,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       after: ", with Westman venues and drive times.",
     },
     reading: [
-      { href: "/blog/winnipeg-venues", label: "Top 10 Winnipeg wedding venues we love working with" },
+      { href: "/blog/winnipeg-venues", label: "Top 10 wedding venues in Winnipeg, Manitoba" },
       { href: "/blog/winnipeg-timeline", label: "Planning your Winnipeg wedding: a DJ timeline" },
       { href: "/blog/playlist-vs-dj", label: "Why a playlist can't replace a pro DJ" },
     ],
