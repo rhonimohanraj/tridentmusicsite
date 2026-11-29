@@ -272,6 +272,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Yes. Company Christmas parties, holiday markets and New Year's Eve socials are a big part of our winter in Brandon. In November 2026 we ran the music for both days of the Apple & Pine Christmas Market in the Keystone Centre's Manitoba Room, and our holiday bookings include a New Year's Eve social at Royal Canadian Legion Branch 3. Send your date, venue and guest count, and you'll have a written quote within 24 hours.",
       },
+      {
+        question: "Do you design the tickets for a Brandon social?",
+        answer:
+          "Yes. Our Essential Social package includes 250 social tickets, and we design them in-house, usually with your favourite engagement photo or a theme you choose. You can add extra tickets if you need more. On the night the package covers the DJ, a full sound system, wireless microphones, dance-floor lighting and requests all night. Send us your hall and date, and we'll quote the social and start on the ticket design.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
