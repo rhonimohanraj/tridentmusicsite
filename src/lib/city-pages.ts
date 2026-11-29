@@ -272,11 +272,6 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Yes. Company Christmas parties, holiday markets and New Year's Eve socials are a big part of our winter in Brandon. In November 2026 we ran the music for both days of the Apple & Pine Christmas Market in the Keystone Centre's Manitoba Room, and our holiday bookings include a New Year's Eve social at Royal Canadian Legion Branch 3. Send your date, venue and guest count, and you'll have a written quote within 24 hours.",
       },
-      {
-        question: "Do you design the tickets for a Brandon social?",
-        answer:
-          "Yes. Our pre-wedding social packages include 250 social tickets that we design in-house, usually with your favourite engagement photo or a theme you choose, and you can add more tickets if you need them. On the night you get the DJ, sound, dance-floor lighting and requests all evening. Send us your hall and date, and we'll quote the social and start on the ticket design.",
-      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
@@ -453,7 +448,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       {
         question: "Will our Winnipeg DJ play clean versions of songs?",
         answer:
-          "Yes, if you want them. Our library carries clean radio edits of the songs most requested at weddings, which helps when grandparents, kids or coworkers are on the dance floor. At your music consultation you decide whether the night stays clean, switches to original versions later in the evening, or plays everything as released. Your do-not-play list still applies to every request.",
+          "Yes, if you want them. Our library carries clean radio edits of the songs most requested at weddings, which helps when grandparents, kids or coworkers are on the dance floor. At your music consultation you decide whether the night stays clean, and your do-not-play list applies to every request.",
       },
       {
         question: "What does our Winnipeg DJ need from the venue?",
