@@ -92,6 +92,18 @@ export function BlogArticle({ post, prev, next }: BlogArticleProps) {
             {paragraph}
           </motion.p>
         ))}
+        {post.cityLink && (
+          <motion.p
+            variants={fadeUp}
+            className="text-base md:text-lg text-muted-foreground leading-[1.9]"
+          >
+            {post.cityLink.before}
+            <Link href={post.cityLink.href} className="text-foreground underline underline-offset-4">
+              {post.cityLink.anchor}
+            </Link>
+            {post.cityLink.after}
+          </motion.p>
+        )}
       </motion.div>
 
       {/* Prev / Next navigation */}

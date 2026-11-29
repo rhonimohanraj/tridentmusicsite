@@ -47,16 +47,14 @@ export default function HomePage() {
           animate="visible"
           variants={{ visible: { transition: { staggerChildren: 0.15 } } }}
         >
-          <motion.p
-            variants={fadeUp}
-            className="text-[10px] uppercase tracking-[0.3em] text-muted-foreground mb-4"
-          >
-            {location.hero.label}
-          </motion.p>
           <motion.h1
             variants={fadeUp}
             className="text-4xl md:text-6xl lg:text-7xl font-[family-name:var(--font-playfair)] leading-[1.05] tracking-tight"
           >
+            {/* Service + place lead-in: the H1 carries the keyword, the tagline stays the display line. */}
+            <span className="block mb-4 font-sans text-xs md:text-sm uppercase tracking-[0.25em] leading-normal text-muted-foreground">
+              {location.hero.h1Lead}
+            </span>{" "}
             for those celebrations
             <br />
             you can <em className="italic">never</em> forget
@@ -193,6 +191,34 @@ export default function HomePage() {
           </motion.div>
 
           <TestimonialsSection testimonials={testimonials} />
+        </div>
+      </section>
+
+      {/* ─── CITY PAGES ─── */}
+      <section className="py-16 md:py-20 px-6 md:px-12 border-t border-theme">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-12 items-baseline">
+          <h2 className="md:col-span-5 text-2xl md:text-3xl font-[family-name:var(--font-playfair)] tracking-tight">
+            Brandon, Winnipeg and the roads between
+          </h2>
+          <p className="md:col-span-7 text-muted-foreground leading-relaxed">
+            Trident Music started in Brandon and still provides DJ entertainment
+            for Brandon weddings, socials, grads, company parties and Wheat Kings
+            game nights at the Keystone Centre. We book weddings and events across
+            Manitoba and Saskatchewan too. For local venues, drive times and answers,
+            see our pages for a{" "}
+            <Link href="/dj-service/brandon" className="text-foreground underline underline-offset-4">
+              wedding DJ in Brandon
+            </Link>{" "}
+            and a{" "}
+            <Link href="/dj-service/winnipeg" className="text-foreground underline underline-offset-4">
+              wedding DJ in Winnipeg
+            </Link>
+            . Planning in Saskatchewan? Start with our{" "}
+            <Link href="/dj-service/regina" className="text-foreground underline underline-offset-4">
+              DJ service in Regina
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

@@ -17,6 +17,8 @@ export interface LocationConfig {
   heroImage: string;
   hero: {
     label: string;
+    /** First line of the homepage H1: service + place, in raw HTML for crawlers. */
+    h1Lead: string;
     headline: string;
     subtitle: string;
   };
@@ -46,18 +48,19 @@ export const DEFAULT_LOCATION: LocationSlug = "generic";
 /** City slugs only — excludes "generic" */
 export const CITY_SLUGS: LocationSlug[] = ["brandon", "winnipeg", "regina"];
 
+// Brandon is a service-area base: city only, never a street address.
 const brandonAddress: LocationAddress = {
-  street: "19 Premier Avenue",
+  street: "",
   cityProvince: "Brandon, MB",
-  postalCode: "R7B 3N9",
-  full: "19 Premier Avenue, Brandon, MB R7B 3N9",
+  postalCode: "",
+  full: "Brandon, MB",
 };
 
 const winnipegAddress: LocationAddress = {
-  street: "425 Ballantrae Dr",
+  street: "425 Ballantrae Dr Suite 110",
   cityProvince: "Winnipeg, MB",
   postalCode: "R3T 6H6",
-  full: "425 Ballantrae Dr, Winnipeg, MB R3T 6H6",
+  full: "425 Ballantrae Dr Suite 110, Winnipeg, MB R3T 6H6",
 };
 
 export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
@@ -72,6 +75,7 @@ export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
       "https://framerusercontent.com/images/5xFSwGZatNRutmzk45FXSubv4qc.webp?width=1800&height=1200",
     hero: {
       label: "Brandon \u00B7 Manitoba",
+      h1Lead: "Wedding DJs in Brandon, Manitoba",
       headline: "for those celebrations\nyou can never forget",
       subtitle:
         "DJ entertainment for weddings, events, and every celebration worth remembering in Brandon and the Westman area.",
@@ -134,6 +138,7 @@ export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
       "https://framerusercontent.com/images/5xFSwGZatNRutmzk45FXSubv4qc.webp?width=1800&height=1200",
     hero: {
       label: "Winnipeg \u00B7 Manitoba",
+      h1Lead: "Wedding DJs in Winnipeg, Manitoba",
       headline: "for those celebrations\nyou can never forget",
       subtitle:
         "The DJ crew Winnipeg couples trust with their biggest nights.",
@@ -197,6 +202,7 @@ export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
       "https://framerusercontent.com/images/5xFSwGZatNRutmzk45FXSubv4qc.webp?width=1800&height=1200",
     hero: {
       label: "Regina \u00B7 Saskatchewan",
+      h1Lead: "Wedding DJs in Regina, Saskatchewan",
       headline: "for those celebrations\nyou can never forget",
       subtitle:
         "Manitoba\u2019s most booked DJ team, now taking dates across Saskatchewan.",
@@ -259,9 +265,10 @@ export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
       "https://framerusercontent.com/images/5xFSwGZatNRutmzk45FXSubv4qc.webp?width=1800&height=1200",
     hero: {
       label: "Brandon \u00B7 Winnipeg \u00B7 Regina",
+      h1Lead: "Wedding DJs in Manitoba & Saskatchewan",
       headline: "for those celebrations\nyou can never forget",
       subtitle:
-        "DJ entertainment for weddings, events, and every celebration worth remembering across Manitoba and Saskatchewan.",
+        "Wedding DJ and MC service across Manitoba, with teams in Brandon and Winnipeg and dates across Saskatchewan. We play socials, grads and company parties too.",
     },
     about: {
       heading:
@@ -303,7 +310,7 @@ export const LOCATIONS: Record<LocationSlug, LocationConfig> = {
       },
     ],
     seo: {
-      title: "Trident Music | Manitoba & Saskatchewan Wedding & Event DJs",
+      title: "Wedding DJ in Manitoba & Saskatchewan | Trident Music",
       description:
         "DJ entertainment for weddings, events, and celebrations across Manitoba and Saskatchewan. Teams in Brandon, Winnipeg, and Regina.",
     },
