@@ -280,7 +280,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       {
         question: "Do you host karaoke in Brandon?",
         answer:
-          "Yes. We can bring a karaoke host to your party, social or grad, with a large song catalogue and a projector and screen so everyone can follow the lyrics. We have run karaoke for a Manitoba safe grad, and you can add a DJ to the same booking for dancing once the singing winds down. Tell us your Brandon venue, date and hours, and we'll quote it.",
+          "Yes. We can bring a karaoke host to your party, social or grad, with a karaoke song catalogue and a projector and screen so everyone can follow the lyrics. We have run karaoke for a Manitoba safe grad, and you can add a DJ to the same booking for dancing once the singing winds down. Tell us your Brandon venue, date and hours, and we'll quote it.",
       },
     ],
     otherCity: {
