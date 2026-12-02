@@ -9,10 +9,11 @@ import TeamShowcase from "@/components/team-showcase";
 import { testimonials, teamMembers, homeShowcase } from "@/lib/data";
 import { useLocation } from "@/components/location-provider";
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 40 },
+// Hero text slides up but never starts invisible: an opacity-0 start makes the
+// hero text (the mobile LCP element) count as painted only after hydration.
+const heroUp = {
+  hidden: { y: 24 },
   visible: (i: number = 0) => ({
-    opacity: 1,
     y: 0,
     transition: {
       delay: i * 0.1,
@@ -48,7 +49,7 @@ export default function HomePage() {
           variants={{ visible: { transition: { staggerChildren: 0.15 } } }}
         >
           <motion.h1
-            variants={fadeUp}
+            variants={heroUp}
             className="text-4xl md:text-6xl lg:text-7xl font-[family-name:var(--font-playfair)] leading-[1.05] tracking-tight"
           >
             {/* Service + place lead-in: the H1 carries the keyword, the tagline stays the display line. */}
@@ -60,12 +61,12 @@ export default function HomePage() {
             you can <em className="italic">never</em> forget
           </motion.h1>
           <motion.p
-            variants={fadeUp}
+            variants={heroUp}
             className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed"
           >
             {location.hero.subtitle}
           </motion.p>
-          <motion.div variants={fadeUp} className="mt-8">
+          <motion.div variants={heroUp} className="mt-8">
             <Link
               href="/inquire"
               className="inline-block bg-foreground text-background px-8 py-3.5 text-xs uppercase tracking-[0.2em] font-medium hover:bg-foreground/90 transition-colors"
