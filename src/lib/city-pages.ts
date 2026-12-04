@@ -277,6 +277,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Yes. Our Essential Social package includes 250 social tickets, and we design them in-house, usually with your favourite engagement photo or a theme you choose. You can add extra tickets if you need more. On the night the package covers the DJ, a full sound system, wireless microphones, dance-floor lighting and requests all night. Send us your hall and date, and we'll quote the social and start on the ticket design.",
       },
+      {
+        question: "Do you host karaoke in Brandon?",
+        answer:
+          "Yes. We can bring a karaoke host to your party, social or grad, with a karaoke song catalogue and a projector and screen so everyone can follow the lyrics. We have run karaoke for a Manitoba safe grad, and you can add a DJ to the same booking for dancing once the singing winds down. Tell us your Brandon venue, date and hours, and we'll quote it.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
@@ -464,6 +469,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         question: "Do you DJ company Christmas parties in Winnipeg?",
         answer:
           "Yes. At a Winnipeg holiday party the same DJ can MC your program, run wireless microphones for speeches and awards, and switch to a dance set once dinner is done. We bring the sound system plus stage and room lighting. December party dates go first, so send your date, venue and guest count early, and you'll have a written quote within 24 hours.",
+      },
+      {
+        question: "Do you DJ bar and bat mitzvahs in Winnipeg?",
+        answer:
+          "Yes. Our MC and DJ package for a bar or bat mitzvah includes a party host who leads the kids through games, dances and dance-offs, plus the grand entrance, candle-lighting, the Motzi and Kiddush introductions and the hora, all cued to your run of show. Dance sets stay clean and age-appropriate, built from your must-play and do-not-play lists. Send your Winnipeg venue, date and guest count for a quote.",
       },
     ],
     otherCity: {
