@@ -282,6 +282,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Our social package runs from 9 pm to 1 am, the hours our Brandon socials book. That covers the DJ, a full sound system, wireless microphones for the draws and announcements, dance-floor lighting and requests all night. On December 4, 2026 we played a pre-wedding social at Royal Canadian Legion Branch 3 on those hours. If your hall books different times, tell us and we'll quote the hours you need.",
       },
+      {
+        question: "Do you host karaoke in Brandon?",
+        answer:
+          "Yes. We can bring a karaoke host to your party, social or grad, with a karaoke song catalogue and a projector and screen so everyone can follow the lyrics. We have run karaoke for a Manitoba safe grad, and you can add a DJ to the same booking for dancing once the singing winds down. Tell us your Brandon venue, date and hours, and we'll quote it.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
@@ -474,6 +479,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         question: "What wedding music do you play during dinner at a Winnipeg reception?",
         answer:
           "Dinner music sits low enough for every table to talk over it, in the styles you choose at your soundtrack planning session, from jazz standards to your favourite artists. Between courses your DJ cues the speeches on the wireless microphones, and the dance sets start once dinner is cleared. Most Winnipeg receptions run until 1 am, so the music carries on from dinner to the last dance.",
+      },
+      {
+        question: "Do you DJ bar and bat mitzvahs in Winnipeg?",
+        answer:
+          "Yes. Our MC and DJ package for a bar or bat mitzvah includes a party host who leads the kids through games, dances and dance-offs, plus the grand entrance, candle-lighting, the Motzi and Kiddush introductions and the hora, all cued to your run of show. Dance sets stay clean and age-appropriate, built from your must-play and do-not-play lists. Send your Winnipeg venue, date and guest count for a quote.",
       },
     ],
     otherCity: {
