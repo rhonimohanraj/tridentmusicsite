@@ -278,6 +278,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
           "Yes. Our Essential Social package includes 250 social tickets, and we design them in-house, usually with your favourite engagement photo or a theme you choose. You can add extra tickets if you need more. On the night the package covers the DJ, a full sound system, wireless microphones, dance-floor lighting and requests all night. Send us your hall and date, and we'll quote the social and start on the ticket design.",
       },
       {
+        question: "What time does the DJ play until at a Brandon social?",
+        answer:
+          "Our social package runs from 9 pm to 1 am, the hours our Brandon socials book. That covers the DJ, a full sound system, wireless microphones for the draws and announcements, dance-floor lighting and requests all night. On December 4, 2026 we played a pre-wedding social at Royal Canadian Legion Branch 3 on those hours. If your hall books different times, tell us and we'll quote the hours you need.",
+      },
+      {
         question: "Do you host karaoke in Brandon?",
         answer:
           "Yes. We can bring a karaoke host to your party, social or grad, with a karaoke song catalogue and a projector and screen so everyone can follow the lyrics. We have run karaoke for a Manitoba safe grad, and you can add a DJ to the same booking for dancing once the singing winds down. Tell us your Brandon venue, date and hours, and we'll quote it.",
@@ -311,7 +316,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
     city: "Winnipeg",
     title: "Wedding & Event DJ in Winnipeg, MB | Trident Music",
     description:
-      "Wedding and event DJs in Winnipeg and the Capital Region: DJ/MC, sound, lighting and a music consultation for weddings, socials and galas. 4.8 on Google.",
+      "Wedding DJs and wedding music in Winnipeg and the Capital Region: DJ/MC, sound, lighting and a music consultation for weddings and galas. 4.8 on Google.",
     h1: "Wedding & Event DJ Service in Winnipeg, Manitoba",
     answer:
       "Trident Music provides wedding and event DJ service across Winnipeg, Manitoba, from our base at 425 Ballantrae Dr, and travels throughout the Capital Region, including Selkirk, Steinbach, Stonewall, Oak Bluff and Headingley. Each booking includes a DJ who also MCs, sound, lighting, a music consultation and coordination on the day, priced as a custom quote for your event. Winnipeg clients rate us 4.8 on Google.",
@@ -469,6 +474,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         question: "Do you DJ company Christmas parties in Winnipeg?",
         answer:
           "Yes. At a Winnipeg holiday party the same DJ can MC your program, run wireless microphones for speeches and awards, and switch to a dance set once dinner is done. We bring the sound system plus stage and room lighting. December party dates go first, so send your date, venue and guest count early, and you'll have a written quote within 24 hours.",
+      },
+      {
+        question: "What wedding music do you play during dinner at a Winnipeg reception?",
+        answer:
+          "Dinner music sits low enough for every table to talk over it, in the styles you choose at your soundtrack planning session, from jazz standards to your favourite artists. Between courses your DJ cues the speeches on the wireless microphones, and the dance sets start once dinner is cleared. Most Winnipeg receptions run until 1 am, so the music carries on from dinner to the last dance.",
       },
       {
         question: "Do you DJ bar and bat mitzvahs in Winnipeg?",
