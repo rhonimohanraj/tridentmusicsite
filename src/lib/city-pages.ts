@@ -473,7 +473,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       {
         question: "What wedding music do you play during dinner at a Winnipeg reception?",
         answer:
-          "Dinner music sits low enough for every table to talk over it, in the styles you choose at your soundtrack planning session, from jazz standards to your favourite artists. Between courses your DJ cues the speeches on the wireless microphones, and the dance sets start once dinner is cleared. Our Essential Wedding package covers the ceremony and reception through 1 am, so the music carries straight through from your Winnipeg ceremony to the last dance.",
+          "Dinner music sits low enough for every table to talk over it, in the styles you choose at your soundtrack planning session, from jazz standards to your favourite artists. Between courses your DJ cues the speeches on the wireless microphones, and the dance sets start once dinner is cleared. Most Winnipeg receptions run until 1 am, so the music carries on from dinner to the last dance.",
       },
     ],
     otherCity: {
