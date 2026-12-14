@@ -314,7 +314,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
   winnipeg: {
     slug: "winnipeg",
     city: "Winnipeg",
-    title: "Wedding & Event DJ in Winnipeg, MB | Trident Music",
+    title: "Wedding DJ in Winnipeg, MB | Trident Music",
     description:
       "Wedding DJs and wedding music in Winnipeg and the Capital Region: DJ/MC, sound, lighting and a music consultation for weddings and galas. 4.8 on Google.",
     h1: "Wedding & Event DJ Service in Winnipeg, Manitoba",
