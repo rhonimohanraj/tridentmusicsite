@@ -282,6 +282,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "Our social package runs from 9 pm to 1 am, the hours our Brandon socials book. That covers the DJ, a full sound system, wireless microphones for the draws and announcements, dance-floor lighting and requests all night. On December 4, 2026 we played a pre-wedding social at Royal Canadian Legion Branch 3 on those hours. If your hall books different times, tell us and we'll quote the hours you need.",
       },
+      {
+        question: "How long should we book a DJ for a company Christmas party in Brandon?",
+        answer:
+          "If there's dancing, book the whole evening. Both company Christmas parties we played at the Victoria Inn this December, on the 10th in the Imperial Ballroom and on the 12th, ran from 5 pm to 1 am, with the DJ booked for the whole night, from cocktails to the last song. For a dinner with speeches and no dancing, a shorter booking with sound and wireless microphones can be enough. Send your start time and we'll quote the hours.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
@@ -474,6 +479,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         question: "What wedding music do you play during dinner at a Winnipeg reception?",
         answer:
           "Dinner music sits low enough for every table to talk over it, in the styles you choose at your soundtrack planning session, from jazz standards to your favourite artists. Between courses your DJ cues the speeches on the wireless microphones, and the dance sets start once dinner is cleared. Most Winnipeg receptions run until 1 am, so the music carries on from dinner to the last dance.",
+      },
+      {
+        question: "Will our guests hear the vows at our Winnipeg ceremony?",
+        answer:
+          "Yes, when the ceremony has its own sound. With ceremony audio added, we usually put a lapel microphone on your officiant and another on the groom, so the vows and the officiant's words carry to the back row. The same setup plays prelude music while guests arrive and cues your processional and recessional songs. For an outdoor ceremony at a Winnipeg park or golf course, we confirm power with the venue before the day.",
       },
     ],
     otherCity: {
