@@ -285,7 +285,7 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
       {
         question: "How long should we book a DJ for a company Christmas party in Brandon?",
         answer:
-          "If there's dancing, book the whole evening. Both company Christmas parties we played at the Victoria Inn this December, on the 10th in the Imperial Ballroom and on the 12th, ran from 5 pm to 1 am, with the DJ booked for the whole night, from cocktails to the last song. For a dinner with speeches and no dancing, a shorter booking with sound and wireless microphones can be enough. Send your start time and we'll quote the hours.",
+          "If there's dancing, book the whole evening. The company Christmas party we played in the Victoria Inn's Imperial Ballroom on December 10, 2026 ran from 5 pm to 1 am, with the DJ booked for the whole night. For a dinner with speeches and no dancing, a shorter booking with sound and wireless microphones can be enough. Send your start time and we'll quote the hours.",
       },
     ],
     otherCity: {
