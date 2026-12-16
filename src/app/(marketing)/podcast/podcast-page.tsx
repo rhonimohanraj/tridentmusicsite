@@ -90,7 +90,7 @@ export default function PodcastPage() {
               variants={fadeUp}
               className="mt-6 text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed"
             >
-              Hosted by Rhoni Mohanraj and Joey Simms, For the Record takes you
+              Hosted by Rhoni and Joey, For the Record takes you
               behind the scenes of the event world and pop culture. We dive into
               the artistry, culture, and unforgettable stories that make events
               extraordinary &mdash; with humor, insight, and bold hot takes in
@@ -133,7 +133,7 @@ export default function PodcastPage() {
           >
             <Image
               src="/images/TridentTeam078.jpg"
-              alt="For The Record podcast hosts Rhoni Mohanraj and Joey Simms"
+              alt="For The Record podcast hosts Rhoni and Joey"
               fill
               sizes="(max-width: 1024px) 100vw, 448px"
               className="object-cover object-center"
