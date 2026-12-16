@@ -271,7 +271,7 @@ function podcastMarkdown(): string {
     "",
     "Conversations worth remembering.",
     "",
-    "Hosted by Rhoni Mohanraj and Joey Simms, For the Record takes you behind the scenes of the event world and pop culture. We dive into the artistry, culture, and unforgettable stories that make events extraordinary — with humor, insight, and bold hot takes in every episode.",
+    "Hosted by Rhoni and Joey, For the Record takes you behind the scenes of the event world and pop culture. We dive into the artistry, culture, and unforgettable stories that make events extraordinary — with humor, insight, and bold hot takes in every episode.",
     "",
     "- Listen on Spotify: https://open.spotify.com/show/5VzFvh1JlEhBMS6ZHZ8SNV",
     "- Watch on YouTube: https://www.youtube.com/@tridenteventgroup",
