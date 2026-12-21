@@ -287,6 +287,11 @@ export const CITY_PAGES: Record<CityPageSlug, CityPageContent> = {
         answer:
           "If there's dancing, book the whole evening. The company Christmas party we played in the Victoria Inn's Imperial Ballroom on December 10, 2026 ran from 5 pm to 1 am, with the DJ booked for the whole night. For a dinner with speeches and no dancing, a shorter booking with sound and wireless microphones can be enough. Send your start time and we'll quote the hours.",
       },
+      {
+        question: "Do you DJ weddings at Oakland Estate near Brandon?",
+        answer:
+          "Yes. Oakland Estate, south of Brandon in the RM of Oakland-Wawanesa, is the venue we play most: seven weddings there in 2025 and eleven between June and the end of August 2026. We know the property well, so we plan the ceremony sound, dinner music and dance floor around its layout before the day. Send your 2027 date and we'll check it against our calendar.",
+      },
     ],
     otherCity: {
       before: "Planning in the city instead? Our page for a ",
